@@ -1,0 +1,7 @@
+@media (max-width: 639px) {
+  .about-title-mobile { font-size: 1.25rem !important; } /* 20px */
+  .about-paragraph-mobile { font-size: 0.875rem !important; } /* 14px */
+  .about-btn-mobile { font-size: 0.875rem !important; } /* 14px */
+  .about-quote-mobile { font-size: 1rem !important; } /* 16px */
+  .about-quote-author-mobile { font-size: 0.875rem !important; font-weight: 700 !important; } /* 14px, bold */
+}

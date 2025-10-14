@@ -1,0 +1,18 @@
+deploy:
+  stage: deploy
+  tags:
+    - testrunner
+  script:
+    - apt-get update && apt-get install -y ssh
+    - mkdir -p /root/.ssh
+    - chmod 700 /root/.ssh
+    - echo "$SSH_PRIVATE_KEY" > /root/.ssh/id_rsa
+    - chmod 600 /root/.ssh/id_rsa
+    - eval $(ssh-agent -s)
+    - ssh-add /root/.ssh/id_rsa
+    - ssh-keyscan -H 65.109.29.120 >> /root/.ssh/known_hosts
+    - ssh -o StrictHostKeyChecking=no root@65.109.29.120 'cd /opt/inc-frontend && git pull https://gitlab.workbrink.com/senew-projects/inc-frontend.git dev &&   npx rimraf node_modules package-lock.json || true &&
+        sleep 5 && npm cache clean --force &&
+        npm i  && npm run build && docker-compose up --build -d'
+  only: 
+    - dev

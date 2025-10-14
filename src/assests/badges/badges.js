@@ -1,0 +1,6 @@
+export { default as badge1 } from './01.png'
+export { default as badge2 } from './02.png'
+export { default as badge3 } from './03.png'
+export { default as badge4 } from './04.png'
+export { default as badge5 } from './05.png'
+export { default as badge6 } from './06.png'

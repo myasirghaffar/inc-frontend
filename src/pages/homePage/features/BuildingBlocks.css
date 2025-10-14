@@ -1,0 +1,36 @@
+@media (max-width: 639px) {
+  .blocks-title-mobile { font-size: 1.25rem !important; }
+  .block-heading-mobile { font-size: 1rem !important; }
+  .blocks-mobile-grid {
+    row-gap: 10rem !important;
+    column-gap: 5rem !important;
+    margin-bottom: 3.5rem !important;
+    position: relative !important;
+    z-index: 1;
+  }
+  .blocks-mobile-center-logo {
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    position: absolute !important;
+    pointer-events: none !important;
+    margin: 0 !important;
+    display: block !important;
+    width: 170px !important;
+    height: 170px !important;
+    z-index: 2;
+  }
+  .blocks-mobile-center-logo img {
+    width: 170px !important;
+    height: 170px !important;
+    object-fit: contain;
+  }
+  .hexagon-mobile-size {
+    width: 115px !important;
+    height: 115px !important;
+  }
+  .blocks-mobile-grid > div:nth-child(3),
+  .blocks-mobile-grid > div:nth-child(4) {
+    margin-top: 4rem !important;
+  }
+}

@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Sora", serif;
+}
+
+.testimnial_img {
+    background: rgb(21, 56, 89);
+    background: linear-gradient(0deg, rgba(21, 56, 89, 1) 50%, rgba(255, 255, 255, 0) 50%);
+}
+
+.gami_card {
+    background: linear-gradient(112.83deg, rgba(255, 255, 255, 0.47) 0%, rgba(255, 255, 255, 0) 110.84%);
+    /* border: 1px solid;
+    border-image-source: radial-gradient(121.49% 277.08% at 0% 0%, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0) 100%)
+        /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected 
+    ; */
+    backdrop-filter: blur(42px)
+}
+
+.backdrop_filter {
+    /* border-image-source: radial-gradient(121.49% 277.08% at 0% 0%, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0) 100%); */
+    backdrop-filter: blur(20px)
+}
+
+.button_shadow {
+    box-shadow: 4px 4px 40px 0px #FFFFFF40;
+}
+
+.start_quiz_bg {
+    background: url('./assests/images/icons_bg.png') !important;
+    background-repeat: repeat;
+    background-size: contain;
+}
+
+/* Custom Scrollbar Styling */
+.custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #031F42 transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #031F42;
+    border-radius: 4px;
+    border: none;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: #031F42;
+}
+
+/* Modal animations */
+.modal-backdrop {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-content {
+    animation: slideIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
